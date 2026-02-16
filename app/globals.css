@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-wedding-cream: #FFF8F0;
+  --color-wedding-gold: #D4A574;
+  --color-wedding-gold-light: #E8C9A0;
+  --color-wedding-blush: #F2D1D1;
+  --color-wedding-blush-dark: #E8A0A0;
+  --color-wedding-sage: #A8C5A0;
+  --color-wedding-sage-dark: #8FB087;
+  --color-wedding-charcoal: #2C2C2C;
+  --color-wedding-warm: #5C4A3A;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+
+  --animate-fade-in: fade-in 0.3s ease-out;
+  --animate-slide-up: slide-up 0.3s ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  background: var(--color-wedding-cream);
+  color: var(--color-wedding-charcoal);
+  font-family: var(--font-sans);
+}
+
+/* Map geography transitions */
+.rsm-geography {
+  transition: fill 0.2s ease, filter 0.2s ease;
+  outline: none;
+}
+
+.rsm-geography:focus {
+  outline: none;
+}
+
+/* Glow effect on hover for highlighted countries */
+.country-highlight:hover {
+  filter: drop-shadow(0 0 8px rgba(212, 165, 116, 0.6));
+}

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(npm view:*)",
+      "Bash(python3:*)",
+      "mcp__ide__getDiagnostics"
+    ]
+  }
+}
